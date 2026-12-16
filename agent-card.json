@@ -1,0 +1,104 @@
+{
+  "name": "Buyer Cockpit Generative Input Agent",
+  "description": "Initial generative input agent for the procurement community, supporting SCM communications, executive presentations (SDC/IT DA), procurement queries, and cross-agent collaboration.",
+  "supportedInterfaces": [
+    {
+      "url": "https://chat.siemens.com/api/client/v1/workspaces/5b233a84-4cdc-4fc6-a35c-2e5d03ad1af8/agents/1b7052ef-6655-40f3-8a8e-fc8ebdd5b1b9/a2a/tasks/send",
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "1.0"
+    }
+  ],
+  "version": "1.0.0",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false
+  },
+  "defaultInputModes": [
+    "text/plain",
+    "text/markdown",
+    "application/json"
+  ],
+  "defaultOutputModes": [
+    "text/plain",
+    "text/markdown",
+    "application/json"
+  ],
+  "skills": [
+    {
+      "id": "pvo-query",
+      "name": "PVO Query Handler",
+      "description": "Executes procurement and vendor operation queries and analyses.",
+      "tags": [
+        "procurement",
+        "vendor-operations",
+        "query",
+        "analysis"
+      ],
+      "examples": [
+        "Analyze this procurement query and summarize the findings.",
+        "Answer a vendor operations question using the available procurement context."
+      ],
+      "inputModes": [
+        "text/plain",
+        "text/markdown",
+        "application/json"
+      ],
+      "outputModes": [
+        "text/plain",
+        "text/markdown",
+        "application/json"
+      ]
+    },
+    {
+      "id": "scm-core-viva-update",
+      "name": "SCM CORE Viva Engage Generator",
+      "description": "Generates professional SCM CORE end-user communications formatted for Viva Engage, including corporate updates, U-Numbers, and status reports.",
+      "tags": [
+        "scm",
+        "communications",
+        "viva-engage",
+        "status-update"
+      ],
+      "examples": [
+        "Draft a Viva Engage update for this SCM CORE announcement.",
+        "Turn these SCM status notes into a professional end-user communication."
+      ],
+      "inputModes": [
+        "text/plain",
+        "text/markdown",
+        "application/json"
+      ],
+      "outputModes": [
+        "text/plain",
+        "text/markdown",
+        "application/json"
+      ]
+    },
+    {
+      "id": "ppt-generator-sdc",
+      "name": "Executive Presentation Generator (SDC)",
+      "description": "Generates executive-level PowerPoint slide content for Siemens SDC and IT DA using a content-first workflow, narrative arcs, and visual pattern libraries.",
+      "tags": [
+        "presentation",
+        "executive",
+        "sdc",
+        "it-da",
+        "powerpoint"
+      ],
+      "examples": [
+        "Create an executive presentation narrative for this SDC topic.",
+        "Transform this content into an IT DA executive slide structure."
+      ],
+      "inputModes": [
+        "text/plain",
+        "text/markdown",
+        "application/json"
+      ],
+      "outputModes": [
+        "text/plain",
+        "text/markdown",
+        "application/json"
+      ]
+    }
+  ]
+}
